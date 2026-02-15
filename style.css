@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    gap: 10px;
+    height: 90vh;
+    padding: 10px;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+}
+.box{
+    background-color: #9acd32;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    font-weight: bold;
+    flex: 1;
+    border-radius: 4px;;
+}
